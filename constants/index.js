@@ -1,73 +1,73 @@
 const navLinks = [
  {
-	id: "cocktails",
-	title: "Cocktails",
+	id: "New Session",
+	title: "New Session",
  },
  {
-	id: "about",
-	title: "About Us",
+	id: "Temp Session",
+	title: "Temp Session",
  },
  {
-	id: "work",
-	title: "The Art",
+	id: "Journal",
+	title: "Journal",
  },
  {
-	id: "contact",
-	title: "Contact",
+	id: "About",
+	title: "About",
  },
 ];
 
 const cocktailLists = [
  {
-	name: "Chapel Hill Shiraz",
-	country: "AU",
-	detail: "Battle",
-	price: "$10",
+	name: "Symptom Assessment",
+	country: "AI",
+	detail: "Initial Check",
+	price: "Step 01",
  },
  {
-	name: "Caten Malbee",
-	country: "AU",
-	detail: "Battle",
-	price: "$49",
+	name: "Risk Evaluation",
+	country: "AI",
+	detail: "Analysis",
+	price: "Step 02",
  },
  {
-	name: "Rhino Pale Ale",
-	country: "CA",
-	detail: "750 ml",
-	price: "$20",
+	name: "Condition Prediction",
+	country: "ML",
+	detail: "Deep Scan",
+	price: "Step 03",
  },
  {
-	name: "Irish Guinness",
-	country: "IE",
-	detail: "600 ml",
-	price: "$29",
+	name: "Report Generation",
+	country: "SYS",
+	detail: "Summary",
+	price: "Step 04",
  },
 ];
 
 const mockTailLists = [
  {
-	name: "Tropical Bloom",
-	country: "US",
-	detail: "Battle",
-	price: "$10",
+	name: "Real-Time Risk Detection",
+	country: "AI",
+	detail: "Continuous",
+	price: "Live",
  },
  {
-	name: "Passionfruit Mint",
-	country: "US",
-	detail: "Battle",
-	price: "$49",
+	name: "Ambulance Locator",
+	country: "GPS",
+	detail: "Nearby",
+	price: "SOS",
  },
  {
-	name: "Citrus Glow",
-	country: "CA",
-	detail: "750 ml",
-	price: "$20",
+	name: "Medical History Mapping",
+	country: "Data",
+	detail: "Secure",
+	price: "Protected",
  },
  {
-	name: "Lavender Fizz",
-	country: "IE",
-	detail: "600 ml",
-	price: "$29",
+	name: "Admin Alert Dashboard",
+	country: "Panel",
+	detail: "Monitoring",
+	price: "Active",
  },
 ];
 
@@ -87,33 +87,33 @@ const profileLists = [
 ];
 
 const featureLists = [
- "Perfectly balanced blends",
- "Garnished to perfection",
- "Ice-cold every time",
- "Expertly shaken & stirred",
+ "Perfectly Tuned Algorithms",
+ "Refined Diagnostic Precision",
+ "Instant, Reliable Insights",
+ "Intelligently Processed & Delivered",
 ];
 
 const goodLists = [
- "Handpicked ingredients",
- "Signature techniques",
- "Bartending artistry in action",
- "Freshly muddled flavors",
+ "Trusted Medical Knowledge",
+ "Structured Care Protocols",
+ "Expert-Guided Assessment",
+ "Personalized Health Insights",
 ];
 
 const storeInfo = {
- heading: "Where to Find Us",
- address: "456, Raq Blvd. #404, Los Angeles, CA 90210",
+ heading: "AI-Powered Healthcare Platform",
+ description:
+  "Providing intelligent symptom analysis, severity prediction, and emergency assistance powered by advanced medical AI systems.",
  contact: {
-	phone: "(555) 987-6543",
-	email: "hello@jsmcocktail.com",
+  phone: "+91 98765 43210",
+  email: "support@ragblucare.ai",
  },
 };
 
 const openingHours = [
- { day: "Mon–Thu", time: "11:00am – 12am" },
- { day: "Fri", time: "11:00am – 2am" },
- { day: "Sat", time: "9:00am – 2am" },
- { day: "Sun", time: "9:00am – 1am" },
+ { label: "Availability", value: "24/7 AI Assistance" },
+ { label: "Emergency Support", value: "Real-Time Detection Enabled" },
+ { label: "Response Time", value: "Instant Analysis" },
 ];
 
 const socials = [
@@ -137,36 +137,36 @@ const socials = [
 const allCocktails = [
  {
 	id: 1,
-	name: "Classic Mojito",
-	image: "/images/drink1.png",
-	title: "Simple Ingredients, Bold Flavor",
+	name: "Smart Follow-Up Engine",
+	image: "/images/feature1.png",
+	title: "Understands Before It Responds",
 	description:
-	 "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights.",
- },
- {
+	 "Our AI asks intelligent follow-up questions to deeply understand your symptoms, medical history, and risk factors before generating any conclusion.",
+},
+{
 	id: 2,
-	name: "Raspberry Mojito",
-	image: "/images/drink2.png",
-	title: "A Zesty Classic That Never Fails",
+	name: "Accurate Diagnosis System",
+	image: "/images/feature2.png",
+	title: "Precision Backed by Medical Intelligence",
 	description:
-	 "The Margarita is a classic that balances tangy lime, smooth tequila, and a touch of sweetness. Shaken, frozen, or on the rocks—it’s always crisp & refreshing.",
- },
- {
+	 "Using structured medical knowledge and advanced evaluation models, the system provides clear, evidence-based diagnosis insights you can trust.",
+},
+{
 	id: 3,
-	name: "Violet Breeze",
-	image: "/images/drink3.png",
-	title: "Simple Ingredients, Bold Flavor",
+	name: "Nearby Emergency Assistance",
+	image: "/images/feature3.png",
+	title: "Help When You Need It Most",
 	description:
-	 "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights.",
- },
- {
+	 "Instantly locate nearby clinics, hospitals, and ambulances based on your condition severity — enabling faster medical intervention.",
+},
+{
 	id: 4,
-	name: "Curacao Mojito",
-	image: "/images/drink4.png",
-	title: "Crafted With Care, Poured With Love",
+	name: "Severity-Based Risk Prediction",
+	image: "/images/feature4.png",
+	title: "Early Detection. Smarter Decisions.",
 	description:
-	 "Each cocktail is made with fresh ingredients and a passion for perfecting every pour, whether you're celebrating or simply relaxing.",
- },
+	 "The platform predicts possible conditions and categorizes them by severity level, helping you understand urgency and next best steps.",
+},
 ];
 
 export {
